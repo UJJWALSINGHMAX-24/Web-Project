@@ -29,60 +29,26 @@
       </ul>
     </nav>
 
-    <a href="https://luciferdonghua.in/">
-      <img src="image/149.jpg" alt="Workplace" width="600" height="379" />
-    </a>
+    <br>
+    <p class="container">I Am God</p>
 
-    <a href="https://luciferdonghua.in/">
-      <img src="image/LEARNING.png" alt="learning" width="200px" height="200px">
-    </a>
-
-    <p style="background-image: url(image/150.jpg);" >यह कोड HTML **Image Map (`<map>` और `<area>`)** का है। इसमें एक ही तस्वीर (`workplace.jpg`) के अलग-अलग हिस्सों को **clickable links** बनाया गया है—मतलब पूरी फोटो एक बटन न होकर, फोटो के अंदर मौजूद अलग-अलग चीज़ें (Computer, Phone, Coffee) अलग-अलग बटन की तरह काम करती हैं।
-
-यह कैसे काम कर रहा है, स्टेप-बाय-स्टेप समझें:
-
----
-
-### 1. मुख्य तस्वीर और नक्शे का कनेक्शन (`usemap` और `name`)
-
-```html
-<img src="workplace.jpg" alt="Workplace" usemap="#workmap" width="400" height="379">
-<map name="workmap">
-
-```
-
-* `usemap="#workmap"` तस्वीर को बताता है कि इस पर `workmap` नाम का नक्शा (map) लगाना है।
-* नीचे `<map name="workmap">` में उसी नाम से सभी clickable हिस्सों की लोकेशन दी गई है।
-
----
-
-### 2. फोटो के अंदर के 3 Clickable हिस्से (`<area>`)
-
-तस्वीर की कुल चौड़ाई `400px` और ऊँचाई `379px` है। इसमें X (बाएं से दाएं) और Y (ऊपर से नीचे) के pixel coordinates देकर 3 हिस्से काटे गए हैं:
-
-1. **Computer (`shape="rect"` — आयताकार हिस्सा):**
-* `coords="34,44,270,350"` का मतलब है: बाएं से `34px`, ऊपर से `44px` पर शुरू होकर बाएं से `270px`, ऊपर से `350px` तक का चौकोर हिस्सा।
-* इस एरिया में कहीं भी क्लिक करने पर `href="computer.htm"` वाला पेज या इमेज खुलती है।
+    
+<div class="container p-5 my-5 border rounded-5">
+  <h1>My First Bootstrap Page</h1>
+  <p>This container has a dark background color and a white text, and some extra padding and margins.</p>
+</div>
 
 
-2. **Phone (`shape="rect"` — आयताकार हिस्सा):**
-* `coords="290,172,333,250"` का मतलब है: फोन वाली जगह का बॉक्स (`290,172` से `333,250` तक)।
-* यहाँ क्लिक करने पर `phone.htm` खुलता है।
+<div class="container p-5 my-5 bg-danger text-white rounded-5">
+  <h1>My First Bootstrap Page</h1>
+  <p>This container has a dark background color and a white text, and some extra padding and margins.</p>
+</div>
 
 
-3. **Cup of coffee (`shape="circle"` — गोल हिस्सा):**
-* `coords="337,300,44"` का मतलब है: कप के बीच का केंद्र बिंदु `(X=337, Y=300)` और उसकी त्रिज्या (radius) `44px`।
-* इस गोले के अंदर क्लिक करने पर `coffee.htm` खुलता है।
-
-
-
----
-
-### संक्षेप में
-
-आमतौर पर `<a><img></a>` लगाने से पूरी इमेज पर एक ही लिंक लगता है, लेकिन `<map>` और `<area>` की मदद से आप एक ही इमेज के अंदर **coordinates (X, Y)** तय करके अलग-अलग चीज़ों पर क्लिक करने से अलग-अलग पेज या इमेज खोल सकते हैं।
-
-क्या आप किसी इमेज के लिए खुद से `coords` निकालना सीखना चाहते हैं या इसे अपने किसी वेब प्रोजेक्ट में इस्तेमाल कर रहे हैं?</p>
+<div class="container p-5 my-5 bg-dark text-white rounded-5">
+  <h1>My First Bootstrap Page</h1>
+  <p>This container has a dark background color and a white text, and some extra padding and margins.</p>
+</div>
 
     <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
     <script src="Learning.js"></script>
