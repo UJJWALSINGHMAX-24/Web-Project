@@ -4,13 +4,14 @@
   box-sizing: border-box;
 }
 body {
-  margin: 0;
+  /* margin: 0;
   min-height: 100vh;
   background-image: url(image/1.jpg);
   background-size: cover;
   background-position: center;
   background-repeat: no-repeat;
-  background-attachment: fixed;
+  background-attachment: fixed; */
+  background-color: white;
 }
 
 ul {
@@ -22,19 +23,20 @@ ul {
   align-items: center;
   overflow: hidden;
   border-bottom: 1px solid white;
+  background-color: black;
 }
 
 ul li a {
   text-decoration: none;
   margin: 9px;
   padding: 16px;
-  color: white;
+  color: rgb(255, 255, 255);
   border-radius: 7px 7px 7px 7px;
 }
 
 ul li a:hover {
-  background-color: aliceblue;
-  color: black;
+  background-color: rgb(255, 255, 255);
+  color: rgb(0, 0, 0);
 }
 .card {
   height: 400px;
@@ -42,14 +44,13 @@ ul li a:hover {
   display: flex;
   flex-direction: column;
   overflow: hidden;
-  background-color: rgb(255, 255, 255) ;
+  background-color: rgb(255, 255, 255);
   /* Subtle aur clean shadow */
 }
 
 .img {
   background-color: rgb(255, 255, 255);
   overflow: hidden;
-  
 }
 
 .img img {
@@ -64,7 +65,6 @@ ul li a:hover {
   border-radius: 13px 13px 0px 0px;
   background-color: bisque;
   .card {
-  box-shadow: 0 -8px 14px -4px rgba(0, 0, 0, 0.12);
-}
-  
+    box-shadow: 0 -8px 14px -4px rgba(0, 0, 0, 0.12);
+  }
 }
